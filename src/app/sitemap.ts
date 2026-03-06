@@ -2,7 +2,7 @@ import { MetadataRoute } from "next";
 import { tools, categories } from "@/lib/tools";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://pixeltools.site";
+  const baseUrl = "https://pexiltools.site";
 
   const staticPages = [
     {

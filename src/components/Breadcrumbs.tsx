@@ -18,13 +18,13 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://pixeltools.site",
+        item: "https://pexiltools.site",
       },
       ...items.map((item, i) => ({
         "@type": "ListItem",
         position: i + 2,
         name: item.name,
-        ...(item.href ? { item: `https://pixeltools.site${item.href}` } : {}),
+        ...(item.href ? { item: `https://pexiltools.site${item.href}` } : {}),
       })),
     ],
   };

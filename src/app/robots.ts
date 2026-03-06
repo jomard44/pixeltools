@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       },
     ],
-    sitemap: "https://pixeltools.site/sitemap.xml",
+    sitemap: "https://pexiltools.site/sitemap.xml",
   };
 }

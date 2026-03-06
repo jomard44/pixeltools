@@ -38,11 +38,11 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "PixelTools" }],
   creator: "PixelTools",
-  metadataBase: new URL("https://pixeltools.site"),
+  metadataBase: new URL("https://pexiltools.site"),
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://pixeltools.site",
+    url: "https://pexiltools.site",
     siteName: "PixelTools",
     title: "PixelTools — Free Online Image Editing Tools",
     description:
